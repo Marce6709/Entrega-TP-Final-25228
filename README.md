@@ -1,0 +1,1 @@
+Readme detalles - Sitio web creado conteniendo información de películas estrenadas en los cines.

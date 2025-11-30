@@ -1,0 +1,87 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.logo-container1 {
+    text-align: center;
+    background: linear-gradient(rgb(243, 116, 226), rgb(236, 164, 7));
+    background-repeat: no-repeat;
+    height: 100%;
+    margin:0;
+    background-attachment: fixed;
+}
+
+.logo-img1 {
+    witdh: 400px;
+    height: 200px;
+}
+
+.login {
+    text-align: center;
+    background-color: #FFD6E0;
+    flex-wrap: wrap;
+    padding: 8px;
+}
+
+.footer {
+    background-color: #FFD6E0;
+    flex-wrap: wrap;
+}
+
+.form-container {
+    text-align: center;
+    margin: 0px;
+    padding: 50px;
+}
+
+.formulario {
+    background-color: #f1b5cc;
+    font-size: 16px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+}
+
+.contacto {
+    background: linear-gradient(rgb(243, 116, 226), rgb(236, 164, 7));
+    background-repeat: no-repeat;
+    height: 100%;
+    margin:0;
+    background-attachment: fixed;
+    /*    background-color: rgb(233, 148, 183);
+    color: rgb(80, 10, 112);
+*/
+}
+
+input[type=email],[type=password],textarea {
+    color: blue;
+    border: none;
+    font-size: 16px;
+}
+
+input[type=email] {
+    margin: 32px;
+    border-bottom: 1px solid darkblue ;
+}
+
+input[type=password] {
+    margin-bottom: 32px;
+    border-bottom: 1px solid darkblue ;
+}
+
+.btn-enviar {
+    margin-bottom: 32px;
+    padding: 8px;
+    background-color: rgb(170, 102, 233);
+    color: rgb(228, 228, 247);
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.btn-enviar:hover {
+    background-color: blueviolet;
+}
